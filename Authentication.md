@@ -36,3 +36,36 @@ sylrtc.init({
   }
 });
 ```
+
+Or, you can use the configure method:
+
+```javascript
+sylrtc.configure({  
+ credentials: { // please enter your given id and token
+    client_id: 'acme',
+    auth_token: '01234567890'
+  }
+});
+```
+
+### Authentication using quick call token
+
+```javascript
+sylrtc.init({  
+ credentials: { //
+    client_id: 'acme',
+    quick_call_token: '01234567890'
+  }
+});
+```
+
+Or, you can use the configure method:
+
+```javascript
+sylrtc.configure({  
+ credentials: { // please enter your given id and token
+    client_id: 'acme',
+    quick_call_token: '01234567890'
+  }
+});
+```
