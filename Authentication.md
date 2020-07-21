@@ -69,3 +69,48 @@ sylrtc.configure({
   }
 });
 ```
+
+### Obtaining the auth token
+
+The preferred authentication method is using the auth token that is obtained on your server-side and is passed to the client. That way you are protecting your client_id, and are only exposing temporary auth_token in client-side code. Auth token is valid for 8 hours, and you can obtain it by doing a POST request on our API’s “auth” end-point. Here is JavaScript sample code:
+
+```javascript
+$.post('https://rtc3.seeyoulink.com/api/auth/', {
+  client_id: client_id,
+  client_token: client_token
+}, (data, status, xhr) => {  
+  if (data.error) {
+    console.log(data.error);
+  } else {
+    console.log('Your auth token:'+ data.data.auth_token);    
+  }
+});
+```
+
+Refreshing of the token happens automatically- when the old one expires, our server will return the refreshed one.
+
+### Obtaining the quick call token
+
+You can obtain it by doing the GET request on our API’s “quick_calling” end-point. Here is JavaScript sample code:
+
+```javascript
+$.get('https://rtc3.seeyoulink.com/api/quick_calling/', { 
+  client_id: client_id,
+  client_token: client_token, 
+  username: username,  
+  user_full_name: user_full_name, 
+  avatar: avatar, 
+  invited_person_name: invited_person_name, 
+  room: room
+}, (data, status, xhr) => {        
+  if (data.error) {
+    console.log('error: '+ data.error);
+  } else {
+    console.log('here is your quick call token '+ data.data.quick_call_token);
+    console.log('here is your full quick call link on SeeYouLink rtc3 server '+ data.data.quick_call_link);
+  }
+});
+```
+See more about quick call links here: Quick call links
+
+
