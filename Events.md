@@ -9,13 +9,14 @@ onlinepresencechanged event is triggered whenever some user enters (come online)
 
 ```javascript
 sylrtc.on('onlinepresencechanged', (onlineUsers) => {
-  // onlineUsers is an array of users that are currently online, e.g.
-  // [{
-  //   username: 'rs-1234-John Doe', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // }]
+  /* onlineUsers is an array of users that are currently online, e.g.
+  [{
+    username: 'rs-1234-John Doe', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  }]
+  */
 
   $('.contact').each(function(i, contact){
     const online = $.grep(onlineUsers, function(user){
