@@ -9,7 +9,8 @@ onlinepresencechanged event is triggered whenever some user enters (come online)
 
 ```javascript
 sylrtc.on('onlinepresencechanged', (onlineUsers) => {
-  /* onlineUsers is an array of users that are currently online, e.g.
+  /*
+  // onlineUsers is an array of users that are currently online, e.g.
   [{
     username: 'rs-1234-John Doe', 
     id: '1234',
@@ -37,13 +38,15 @@ incomingcall event is fired when the user receives an incoming call. It passes a
 
 ```javascript
 sylrtc.on('incomingcall', (caller) => {
-  // caller object is returned
-  // {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // }
+  /*
+  // caller object is returned:
+  {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  }
+  */
 });
 ```
 
@@ -52,13 +55,15 @@ outgoingcall event is fired when the user initiates the call to some other user.
 
 ```javascript
 sylrtc.on('outgoingcall',(target_user) => {
-  // target_user object is returned
-  // {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // }
+  /*
+  // target_user object is returned:
+  {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  }
+  */
 });
 ```
 
@@ -67,13 +72,15 @@ callstarted event is fired when the call is established. It passes along the use
 
 ```javascript
 sylrtc.on('callstarted', (correspondent) => {
-  // correspondent user object is returned
-  // {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // }
+  /*
+  // correspondent user object is returned:
+  {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  }
+  */
 });
 ```
 
@@ -81,16 +88,18 @@ sylrtc.on('callstarted', (correspondent) => {
 callcompleted event is fired when the call finished. It passes along the object with the information about the call.
 ```javascript
 sylrtc.on('callcompleted', (call) => {
-  // call object is returned
-  // { user: {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // },
-  //  duration: 67, call duration in seconds
-  //  messages: 2 number of messages exchanged in chat while in the call
-  // } 
+  /*
+  // call object is returned:
+  { user: {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  },
+    duration: 67, // call duration in seconds
+    messages: 2 // number of messages exchanged in chat while in the call
+  }
+  */ 
 });
 ```
 
@@ -98,14 +107,17 @@ sylrtc.on('callcompleted', (call) => {
 missedcall event is fired when the user missed the call. It passes along the object with the information about the missed call.
 ```javascript
 sylrtc.on('missedcall', (missed_call) => {
-  // missed_call object is returned
-  // { user: {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // },
-  // time: '23:14', time of the missed call in users local time, 24h format
+  /*
+  // missed_call object is returned:
+  { user: {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  },
+  time: '23:14', // time of the missed call in users local time, 24h format
+  }
+  */
 });
 ```
 
@@ -113,15 +125,17 @@ sylrtc.on('missedcall', (missed_call) => {
 callrejected event is fired when the call that the user initiate is rejected. It passes along the object with the information about the rejected call.
 ```javascript
 sylrtc.on('callrejected', (rejected_call) => {
-  // rejected_call object is returned
-  // { user: {
-  //   prefix: 'rs', 
-  //   id: '1234',
-  //   full_name: 'John Doe',
-  //   avatar: '/_UserUploads/ProfileImg/1234'
-  // },
-  // reason: 'user_busy'
-  // }
+  /*
+  // rejected_call object is returned:
+  { user: {
+    prefix: 'rs', 
+    id: '1234',
+    full_name: 'John Doe',
+    avatar: '/_UserUploads/ProfileImg/1234'
+  },
+  reason: 'user_busy'
+  }
+  */
 });
 ```
 Possible values of the reason field are:
@@ -136,7 +150,7 @@ message event is fired when new peer (other online user in the same room) messag
 ```javascript
 sylrtc.on('message', function(message){
   /*
-  example message object:
+  // example message object:
   data: "test",
   user: {
     avatar: "https://staging.seeyoulink.com/uploads/elder/2039/avatar/medium_avatar.jpeg",
