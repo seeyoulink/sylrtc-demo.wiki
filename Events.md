@@ -148,7 +148,7 @@ call_full - target user is already in the conference call with 4 participants an
 message event is fired when new peer (other online user in the same room) message is received.
 
 ```javascript
-sylrtc.on('message', function(message){
+sylrtc.on('message', (message) => {
   /*
   // example message object:
   data: "test",
@@ -169,7 +169,7 @@ Message object consists of data (can be string, array, or object) and the user o
 event is fired every time you send or receive chat message.
 
 ```javascript
-sylrtc.on('chatmessage', function(data){
+sylrtc.on('chatmessage', (data) => {
   /*
   // example data object:
   message: "message body",
