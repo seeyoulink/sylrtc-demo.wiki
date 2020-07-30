@@ -162,4 +162,25 @@ sylrtc.on('message', function(message){
   */
 });
 ```
-Message object consists of data (can be string, array, or object) and the user object- sender of the message. 
+Message object consists of data (can be string, array, or object) and the user object - sender of the message.
+
+### chatmessage
+
+event is fired every time you send or receive chat message.
+
+```javascript
+sylrtc.on('chatmessage', function(data){
+  /*
+  // example data object:
+  message: "message body",
+  user: {
+    avatar: "https://staging.seeyoulink.com/uploads/elder/2039/avatar/medium_avatar.jpeg",
+    full_name: "Zoran Curcin",
+    id: "2039",
+    username: "e-2039-Zoran Curcin",
+    username_prefix: "e"
+  }
+  */
+});
+```
+Data object consists of message (string) and the user object - sender of the message.  
