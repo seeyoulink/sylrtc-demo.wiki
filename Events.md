@@ -164,7 +164,7 @@ sylrtc.on('message', function(message){
 ```
 Message object consists of data (can be string, array, or object) and the user object - sender of the message.
 
-### chatmessage
+#### chatmessage
 
 event is fired every time you send or receive chat message.
 
