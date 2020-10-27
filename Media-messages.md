@@ -18,11 +18,36 @@ sylrtc.init({
 });
 
 sylrtc.on('mediamessageuploaded', (data) => {
-// data object
+// example of returned data object
 // {
-//  message_id: 
+//   expiration_time: "2020-11-26T10:03:16.698Z"  
+//   message_id: "ca8403f6158f2e5062e4bc5db17e0399e703766faca0f389105390abdcda244f"
+//   message_link: "https://rtc3.seeyoulink.com/demo/message.html?message_id=ca8403f6158f2e5062e4bc5db17e0399e703766faca0f389105390abdcda244f"
+//   message_type: "audio"
+//   to: {
+//     avatar: "https://staging.seeyoulink.com/uploads/elder/3225/avatar/medium_avatar.jpeg"
+//     full_name: "John Doe"
+//     id: "3225"
+//     username: "e-3225-John Doe"
+//     username_prefix: "e"
+//     voicemailEmail: "johndoe@email.com"
+//   }  
 // }
+  
+  return new Promise((resolve, reject) => {
+    sendWithCustomEmailService().then(() => {
+      const custom_success_message = 'Email successfully sent!';
+      resolve(custom_success_message);
+    }).catch() => {
+    reject(error);
+    });
+  });  
 });
+
+const username = 'e-3225-John Doe';
+const voicemailEmail = 'johndoe@email.com';
+
+sylrtc.performCall(username, voicemailEmail);
 ```
 
 
