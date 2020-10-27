@@ -39,7 +39,7 @@ sylrtc.on('mediamessageuploaded', (data) => {
       const custom_success_message = 'Email successfully sent!';
       resolve(custom_success_message);
     }).catch() => {
-    reject(error);
+      reject(error);
     });
   });  
 });
@@ -49,7 +49,7 @@ const voicemailEmail = 'johndoe@email.com';
 
 sylrtc.performCall(username, voicemailEmail);
 ```
-
+It's important that the callback function for 'mediamessageuploaded' event returns a promise and that you resolve that promise returning the custom message to be displayed when all processes are finished.  
 
 
 
