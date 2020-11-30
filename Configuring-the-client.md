@@ -4,7 +4,7 @@ Configuration of the sylrtc client can be done using the configure method, or by
 
 #### rtc_server
 
-Specifies to which RTC server to connect. The default is SeeYouLink RTC3 server (https://rtc3.seeyoulink.com). In most cases, you should not change this.
+Specifies to which RTC server to connect. The default is the Talaria RTC server (https://rtc.talaria.solutions). In most cases, you should not change this.
 ```javascript
 sylrtc.configure({
   rtc_server: 'myrtcserver.mydomain.com'
