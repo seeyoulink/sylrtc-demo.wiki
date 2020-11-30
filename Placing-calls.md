@@ -4,7 +4,7 @@ To place the call, you need to use the performCall method and pass username on t
 sylrtc.performCall(username);
 ```
 
-To initiate the call to somebody (e.g. between your users) you need to know the username that person has on the SeeYouLink RTC server. Username on the RTC server gets assigned when the user connects to the RTC server and is set using init or configure methods with provided user param. Username is formed using prefix (optional), is and full_name in the user configuration param separated with the dash character:
+To initiate the call to somebody (e.g. between your users) you need to know the username that person has on the Talaria RTC server. Username on the RTC server gets assigned when the user connects to the RTC server and is set using init or configure methods with provided user param. Username is formed using prefix (optional), is and full_name in the user configuration param separated with the dash character:
 ```
 <prefix>-<id>-<full_name>
 ```
