@@ -22,10 +22,10 @@ sylrtc.on('mediamessageuploaded', (data) => {
 // {
 //   expiration_time: "2020-11-26T10:03:16.698Z"  
 //   message_id: "ca8403f6158f2e5062e4bc5db17e0399e703766faca0f389105390abdcda244f"
-//   message_link: "https://rtc3.seeyoulink.com/demo/message.html?message_id=ca8403f6158f2e5062e4bc5db17e0399e703766faca0f389105390abdcda244f"
+//   message_link: "https://rtc.talaria.solutions/demo/message.html?message_id=ca8403f6158f2e5062e4bc5db17e0399e703766faca0f389105390abdcda244f"
 //   message_type: "audio"
 //   to: {
-//     avatar: "https://staging.seeyoulink.com/uploads/elder/3225/avatar/medium_avatar.jpeg"
+//     avatar: "https://rtc.talaria.solutions/uploads/elder/3225/avatar/medium_avatar.jpeg"
 //     full_name: "John Doe"
 //     id: "3225"
 //     username: "e-3225-John Doe"
