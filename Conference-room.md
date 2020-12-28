@@ -21,7 +21,7 @@ And then to open UI dialog
 sylrtc.confRoom.open();
 ```
 
-###vCreate a conference room using code only
+### Create a conference room using code only
 
 ```javascript
 sylrtc.confRoom.create({
