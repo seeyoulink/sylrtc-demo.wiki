@@ -27,7 +27,7 @@ Once connected, the user will be registered with the username '-0001-Jon Doe'.
 ```javascript
 sylrtc.configure({ 
   user: {
-    prefix: 'acme1'
+    prefix: 'acme1',
     id: '0001', 
     full_name: 'Jon Doe' 
   },
