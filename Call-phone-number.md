@@ -16,5 +16,5 @@ sylrtc.configure({
 And then
 
 ```javascript
-sylrtc.phoneCall.open()
+sylrtc.phoneCall.open();
 ```
