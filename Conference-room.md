@@ -15,13 +15,13 @@ sylrtc.configure({
 });
 ```
 
-And then if you want to open UI dialog
+And then to open UI dialog
 
 ```javascript
 sylrtc.confRoom.open();
 ```
 
-Or if you want to do it without the UI using code only
+###vCreate a conference room using code only
 
 ```javascript
 sylrtc.confRoom.create({
