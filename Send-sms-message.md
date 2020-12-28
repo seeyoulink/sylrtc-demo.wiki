@@ -22,5 +22,9 @@ sylrtc.sms.open();
 or via code
 
 ```javascript
-sylrtc.sms.send('phone_number', 'message');
+sylrtc.sms.send('phone_number', 'message').then(() => {
+  // do something on success
+}).catch(error => {
+  // handle error
+});
 ```
