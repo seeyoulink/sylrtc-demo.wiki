@@ -1,4 +1,4 @@
-You can send an SMS message to any phone number. Be sure to connect to the rtc server before you try to call or perform the configure method passing the credentials and the user object.
+You can send an SMS message to any phone number. Be sure to connect to the rtc server before you try to call or perform the configure method passing the credentials and the user object. You can choose to open the UI dialog or do it from code.
 
 ```javascript
 sylrtc.configure({
@@ -13,8 +13,14 @@ sylrtc.configure({
 });
 ```
 
-And then
+And then to open UI dialog
 
 ```javascript
 sylrtc.sms.open();
+```
+
+or via code
+
+```javascript
+sylrtc.sms.send('phone_number', 'message');
 ```
