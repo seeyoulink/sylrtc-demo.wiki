@@ -27,3 +27,16 @@ $.get('/api/quick_calling/', {
 ```
 
 You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
+
+### Get quick links using built-in UI
+
+```javascript
+  sylrtc.quickLinks.open();
+```
+
+### Get quick links using code only
+```javascript
+  sylrtc.quickLinks.get().then(data => {
+    
+  }).catch(error => console.log(error));
+```
