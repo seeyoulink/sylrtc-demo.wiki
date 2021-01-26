@@ -49,7 +49,27 @@ const voicemailEmail = 'johndoe@email.com';
 
 sylrtc.performCall(username, voicemailEmail);
 ```
-It's important that the callback function for 'mediamessageuploaded' event returns a promise and that you resolve that promise returning the custom message to be displayed when all processes are finished.  
+It's important that the callback function for 'mediamessageuploaded' event returns a promise and that you resolve that promise returning the custom message to be displayed when all processes are finished.
+
+### Get the list of all media messages using built-in UI
+
+```javascript
+sylrtc.avMessages.open();
+```
+
+### Get the list of all media messages using code only
+
+```javascript
+sylrtc.avMessages.get().then(data => {
+  // example of the data object:
+  // created_at: "2021-01-26T10:24:14.000Z"
+  // expiration_time: "2021-02-25T10:24:14.000Z"
+  // last_accessed_at: null
+  // message_id: "b110eba510dcb046626f525cda889d61d99ab56fbffce692b8afac0672ecfaea"
+  // receipient_name: "Test User"
+  // title: "Message title"
+}).catch(error => console.log(error));
+```
 
 
 
