@@ -47,6 +47,12 @@ sylrtc.confRoom.openList();
 
 ```javascript
 sylrtc.confRoom.getList().then((data) => {
-  
+  // example of the data object
+  // accessible_from: "2021-01-26T10:03:10.000Z"
+  // accessible_to: "2021-01-27T10:03:10.000Z"
+  // created_at: "2021-01-26T10:03:10.000Z"
+  // mode: "collaboration"
+  // room_id_token: "c590d2bfbe26ba5a4c549b87146a22da79e22bc79b9c42e17229d3340dd3bc69"
+  // title: "Test conference room"
 }).catch(error => console.log(error));
 ```
