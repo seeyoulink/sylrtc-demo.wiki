@@ -38,7 +38,12 @@ sylrtc.confRoom.create({
 });
 ```
 
-### Get conference rooms list using UI
+### Get conference rooms list using built-in UI
+```javascript
+sylrtc.confRoom.openList();
+```
+
+### Get conference rooms list using code only
 
 ```javascript
 sylrtc.confRoom.getList().then((data) => {
