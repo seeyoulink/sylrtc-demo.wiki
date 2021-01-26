@@ -37,3 +37,15 @@ sylrtc.confRoom.create({
   accessible_to: Date Object
 });
 ```
+
+### Get conference rooms list using UI
+
+```javascript
+sylrtc.confRoom.getList().then((data) => {
+  // expiration_time: "2021-01-22T22:38:40.000Z"
+  // invited_person_name: "Test User"
+  // last_used_at: "2021-01-21T23:34:35.000Z"
+  // room: "Test Room"
+  // token: "aaf499a69391b2c9763c7956f1472da069f5802febd453ae401209cdfdd56908"
+}).catch(error => console.log(error));
+```
