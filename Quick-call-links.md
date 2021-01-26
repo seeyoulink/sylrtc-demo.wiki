@@ -36,13 +36,12 @@ You can create a landing page for quick call links on your server in order to fu
 
 ### Get quick links using code only
 ```javascript
-  sylrtc.quickLinks.get().then(data => {
-    // example of the data object
-    // accessible_from: "2021-01-26T10:03:10.000Z"
-    // accessible_to: "2021-01-27T10:03:10.000Z"
-    // created_at: "2021-01-26T10:03:10.000Z"
-    // mode: "collaboration"
-    // room_id_token: "c590d2bfbe26ba5a4c549b87146a22da79e22bc79b9c42e17229d3340dd3bc69"
-    // title: "Test conference"
-  }).catch(error => console.log(error));
+sylrtc.quickLinks.get().then(data => {
+  // example of the data object
+  // expiration_time: "2021-01-22T22:38:40.000Z"
+  // invited_person_name: "Zweischen"
+  // last_used_at: "2021-01-21T23:34:35.000Z"
+  // room: ""
+  // token: "aaf499a69391b2c9763c7956f1472da069f5802febd453ae401209cdfdd56908"
+}).catch(error => console.log(error));
 ```
