@@ -31,7 +31,7 @@ You can create a landing page for quick call links on your server in order to fu
 ### Get quick links using built-in UI
 
 ```javascript
-  sylrtc.quickLinks.open();
+sylrtc.quickLinks.open();
 ```
 
 ### Get quick links using code only
