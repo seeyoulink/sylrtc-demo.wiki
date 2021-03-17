@@ -172,13 +172,14 @@ event is fired every time you send or receive chat message.
 sylrtc.on('chatmessage', (data) => {
   /*
   // example data object:
-  message: "message body",
-  user: {
-    avatar: "https://staging.seeyoulink.com/uploads/elder/2039/avatar/medium_avatar.jpeg",
-    full_name: "Zoran Curcin",
-    id: "2039",
-    username: "e-2039-Zoran Curcin",
-    username_prefix: "e"
+  created_at: '2021-03-17T10:42:04.585Z'
+  created_by: 'demo-1234-John Doe'
+  participants: ['demo-1234-John', 'demo-5678-Jane', 'demo-9101-Jim']
+  text: "hallo" // will be present if it's text message
+  file: { // will be present if it's file transfer 
+    name: 'podcast_12.mp3'
+    type: 'audio/mpeg'
+    size: '133.81' // MB
   }
   */
 });
