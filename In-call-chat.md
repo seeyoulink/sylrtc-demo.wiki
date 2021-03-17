@@ -1,1 +1,0 @@
-During the call, the chat window can be open and text messages can be exchanged.
