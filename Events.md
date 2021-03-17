@@ -169,7 +169,7 @@ Message object consists of data (can be string, array, or object) and the user o
 event is fired every time you send or receive chat message.
 
 ```javascript
-sylrtc.on('chatmessage', (data) => {
+sylrtc.on('chatmessage', (message) => {
   /*
   // example data object:
   created_at: '2021-03-17T10:42:04.585Z'
