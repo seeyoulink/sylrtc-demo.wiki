@@ -184,4 +184,3 @@ sylrtc.on('chatmessage', (message) => {
   */
 });
 ```
-Data object consists of message (string) and the user object - sender of the message.  
