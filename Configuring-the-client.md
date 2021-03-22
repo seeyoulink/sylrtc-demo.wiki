@@ -136,10 +136,10 @@ sylrtc.configure({
 });
 ```
 
-### preserve_chat_conversations_in_local_storage
+#### preserve_chat_conversations_in_local_storage
 This option is to store chat conversations in the browser's local storage. (default is true)
 
-### chat_message_getter
+#### chat_message_getter
 A promise that will return messages for the given array of participants. Used when storing conversations on the client's server. (default is ```null```)
 
 
