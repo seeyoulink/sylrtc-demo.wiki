@@ -21,7 +21,8 @@ function getChatMessages(participants){
     });
   });
 }
-
+// sylrtc.config
+// ...
 {
 chat_message_getter: getChatMessages
 }
