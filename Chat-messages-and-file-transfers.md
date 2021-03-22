@@ -45,3 +45,7 @@ sylrtc.chat.close();
 ### Events
 
 See the Events section in the documentation.
+
+### Save chat messages to a self-hosted database
+
+You can use ```javascript sylrtc.on('chatmessage');``` to get received a message from another participant and store it to the database via your own method.
