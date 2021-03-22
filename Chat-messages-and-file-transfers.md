@@ -44,7 +44,7 @@ sylrtc.chat.close();
 
 ### Events
 
-See the  section in the documentation.
+See the [Events](https://github.com/seeyoulink/sylrtc-demo/wiki/Events#chatmessage) section in the documentation.
 
 ### Save chat messages to a self-hosted database
 
