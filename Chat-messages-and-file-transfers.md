@@ -13,6 +13,26 @@ sylrtc.chat.open(['demo-1234-John Doe', 'demo-5678-Jane Doe']);
 
 ```chat_message_getter``` - A promise that will return messages for the given array of participants. Used when storing conversations on the client's server. (default is ```null```)
 
+```javascript
+function getChatMessages(participants){  
+  return new Promise(function(resolve){
+    var data = {
+      client_id: 'string',
+      client_token: $('#client_token').val(),
+      participants: participants.join()
+    };
+  
+    $.get( "/api/get_chat_messages/", data, function(messages) {      
+      resolve(messages);
+    });
+  });
+}
+
+{
+chat_message_getter: getChatMessages
+}
+```
+
 If you set the second parameter, the first one will be ignored.
 
 ### Clear chat conversations in local storage
