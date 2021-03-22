@@ -28,7 +28,7 @@ chat_message_getter: getChatMessages
 }
 ```
 
-If you set the second parameter, the first one will be ignored.
+If you set the second option (```chat_message_getter```), the first one will be ignored.
 
 ### Clear chat conversations in local storage
 That is recommended to be performed when a user is logged off from your application or website.
