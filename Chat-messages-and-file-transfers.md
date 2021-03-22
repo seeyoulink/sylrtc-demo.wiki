@@ -44,4 +44,4 @@ sylrtc.chat.close();
 
 ### Events
 
-See the Events section in the documentation
+See the Events section in the documentation.
