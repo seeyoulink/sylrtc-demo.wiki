@@ -48,4 +48,23 @@ See the Events section in the documentation.
 
 ### Save chat messages to a self-hosted database
 
-You can use ```javascript sylrtc.on('chatmessage');``` to get received a message from another participant and store it to the database via your own method.
+You can use ```sylrtc.on('chatmessage');``` to get a message received from another participant and store it in the database via your own method. See the example below.
+
+```javascript
+sylrtc.on('chatmessage', (message) => {
+  /*
+  // returned message object
+  created_at: '2021-03-17T10:42:04.585Z'
+  created_by: 'demo-1234-John Doe'
+  participants: ['demo-1234-John', 'demo-5678-Jane', 'demo-9101-Jim']
+  text: "hallo" // will be present if it's text message
+  file: { // will be present if it's file transfer 
+    name: 'podcast_12.mp3'
+    type: 'audio/mpeg'
+    size: '133.81' // MB
+  }
+  */
+
+  saveMessageInDatabase(message);
+});
+```
