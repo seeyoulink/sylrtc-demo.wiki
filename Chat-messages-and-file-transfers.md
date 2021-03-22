@@ -15,14 +15,8 @@ sylrtc.chat.open(['demo-1234-John Doe', 'demo-5678-Jane Doe']);
 
 ```javascript
 function getChatMessages(participants){  
-  return new Promise(function(resolve){
-    var data = {
-      client_id: 'string',
-      client_token: $('#client_token').val(),
-      participants: participants.join()
-    };
-  
-    $.get( "/api/get_chat_messages/", data, function(messages) {      
+  return new Promise(function(resolve){  
+    $.get( "/api/get_chat_messages/", participants, function(messages) {      
       resolve(messages);
     });
   });
