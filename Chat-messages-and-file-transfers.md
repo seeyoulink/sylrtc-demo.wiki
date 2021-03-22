@@ -9,9 +9,9 @@ sylrtc.chat.open(['demo-1234-John Doe', 'demo-5678-Jane Doe']);
 
 ### Chat options
 
-```preserve_chat_conversations_in_local_storage``` (default is true)
+```preserve_chat_conversations_in_local_storage``` - used to preserve conversations in browser's local storage (default is ```true```)
 
-```chat_message_getter``` (promise that will return messages for the given array of a participants)
+```chat_message_getter``` - a promise that will return messages for the given array of participants (default is ```null```)
 
 If you set the second parameter, the first one will be ignored.
 
